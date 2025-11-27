@@ -10,8 +10,8 @@ const Footer = () => {
                         <div className="space-y-4">
                             <a href="#" className="inline-flex items-center gap-3">
                                 <svg className="w-10 h-10 text-white" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
-                                    <path d="M7 12c1.5-2 4-2 6 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="1.5" />
+                                    <path d="M7 12c1.5-2 4-2 6 0" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinecap="round" />
                                 </svg>
                                 <span className="text-white font-semibold text-lg">YourCompany</span>
                             </a>
@@ -28,28 +28,28 @@ const Footer = () => {
 
                             <ul className="space-y-3 text-sm">
                                 <li className="flex items-start gap-3">
-                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 8v8a2 2 0 0 1-2 2h-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 8v8a2 2 0 0 1-2 2h-1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinecap="round" /></svg>
                                     <div>
                                         <div className="text-gray-300">45/30 Road 10, City Town</div>
                                     </div>
                                 </li>
 
                                 <li className="flex items-start gap-3">
-                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 8v6a2 2 0 0 1-2 2h-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 8v6a2 2 0 0 1-2 2h-1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinecap="round" /></svg>
                                     <div>
                                         <a href="tel:+880123456789" className="text-gray-300 hover:text-teal-300">+88 0123 456 789</a>
                                     </div>
                                 </li>
 
                                 <li className="flex items-start gap-3">
-                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8l9 6 9-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8l9 6 9-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinecap="round" /></svg>
                                     <div>
                                         <a href="mailto:info@yourdomain.com" className="text-gray-300 hover:text-teal-300">info@yourdomain.com</a>
                                     </div>
                                 </li>
 
                                 <li className="flex items-start gap-3">
-                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                    <svg className="w-5 h-5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinecap="round" /></svg>
                                     <div className="text-sm text-gray-400">Skype: you_online</div>
                                 </li>
                             </ul>
