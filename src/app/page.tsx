@@ -1,4 +1,3 @@
-import { ErrorBoundaryHandler } from "next/dist/client/components/error-boundary";
 
 import Banner from '../components/Banner'
 export default async function Home() {
@@ -23,7 +22,6 @@ export default async function Home() {
 
           <div className="h-56 bg-slate-100 rounded-lg flex items-center justify-center text-slate-400">
 
-            <svg className="w-40 h-40" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7h18M3 12h18M3 17h18" strokeWidth="1.5" /></svg>
           </div>
         </section>
 
